@@ -1,0 +1,103 @@
+@model ComicSys.Models.RentalCreateViewModel
+@{
+    ViewData["Title"] = "Rent Book(s)";
+    var books = (List<ComicSys.Models.ComicBook>)ViewBag.ComicBooks;
+}
+
+<h1>Rent Book(s)</h1>
+
+<div class="row">
+    <div class="col-md-8">
+        <form asp-action="Create" id="rentalForm">
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <div class="mb-3">
+                <label asp-for="CustomerId" class="form-label"></label>
+                <select asp-for="CustomerId" asp-items="ViewBag.Customers" class="form-select">
+                    <option value="">-- Select customer --</option>
+                </select>
+                <a asp-controller="Customers" asp-action="Register" target="_blank" class="form-text">New customer? Register here</a>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label asp-for="RentalDate" class="form-label"></label>
+                    <input asp-for="RentalDate" type="date" class="form-control" />
+                </div>
+                <div class="col-md-6 mb-3">
+                    <label asp-for="ReturnDate" class="form-label"></label>
+                    <input asp-for="ReturnDate" type="date" class="form-control" />
+                </div>
+            </div>
+
+            <h5>Books to rent</h5>
+            <table class="table" id="linesTable">
+                <thead>
+                    <tr>
+                        <th>Comic book</th>
+                        <th style="width:120px">Quantity</th>
+                        <th style="width:160px">Price/day</th>
+                        <th style="width:60px"></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="line-row">
+                        <td>
+                            <select name="Lines[0].ComicBookId" class="form-select book-select">
+                                <option value="">-- Select book --</option>
+                                @foreach (var b in books)
+                                {
+                                    <option value="@b.Id" data-price="@b.PricePerDay">@b.Name</option>
+                                }
+                            </select>
+                        </td>
+                        <td><input name="Lines[0].Quantity" type="number" min="1" value="1" class="form-control" /></td>
+                        <td><input name="Lines[0].PricePerDay" type="number" step="0.01" min="0" class="form-control price-input" /></td>
+                        <td><button type="button" class="btn btn-outline-danger btn-sm remove-row">x</button></td>
+                    </tr>
+                </tbody>
+            </table>
+            <button type="button" id="addLine" class="btn btn-outline-secondary btn-sm mb-3">+ Add another book</button>
+
+            <div>
+                <button type="submit" class="btn btn-primary">Save Rental</button>
+                <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        let lineIndex = 1;
+        document.getElementById('addLine').addEventListener('click', function () {
+            const tbody = document.querySelector('#linesTable tbody');
+            const firstRow = tbody.querySelector('.line-row');
+            const newRow = firstRow.cloneNode(true);
+            newRow.querySelectorAll('select, input').forEach(el => {
+                el.name = el.name.replace(/Lines\[\d+\]/, `Lines[${lineIndex}]`);
+                if (el.tagName === 'SELECT') el.value = '';
+                else if (el.type === 'number' && el.classList.contains('price-input')) el.value = '';
+                else if (el.type === 'number') el.value = '1';
+            });
+            tbody.appendChild(newRow);
+            lineIndex++;
+        });
+
+        document.querySelector('#linesTable').addEventListener('click', function (e) {
+            if (e.target.classList.contains('remove-row')) {
+                const rows = document.querySelectorAll('.line-row');
+                if (rows.length > 1) e.target.closest('tr').remove();
+            }
+        });
+
+        document.querySelector('#linesTable').addEventListener('change', function (e) {
+            if (e.target.classList.contains('book-select')) {
+                const price = e.target.selectedOptions[0]?.dataset.price;
+                const row = e.target.closest('tr');
+                const priceInput = row.querySelector('.price-input');
+                if (price && !priceInput.value) priceInput.value = price;
+            }
+        });
+    </script>
+}

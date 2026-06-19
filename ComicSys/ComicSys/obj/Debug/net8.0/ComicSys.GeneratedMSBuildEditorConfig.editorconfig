@@ -1,0 +1,107 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ComicSys
+build_property.RootNamespace = ComicSys
+build_property.ProjectDir = /Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys
+build_property._RazorSourceGeneratorDebug = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/ComicBooks/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29taWNCb29rcy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/ComicBooks/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29taWNCb29rcy9EZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/ComicBooks/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29taWNCb29rcy9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/ComicBooks/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29taWNCb29rcy9FZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/ComicBooks/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ29taWNCb29rcy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Customers/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXJzL0RlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Customers/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXJzL0VkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Customers/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXJzL0luZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Customers/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvQ3VzdG9tZXJzL1JlZ2lzdGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Rentals/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmVudGFscy9DcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Rentals/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmVudGFscy9EZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Rentals/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmVudGFscy9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Reports/RentalReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUmVwb3J0cy9SZW50YWxSZXBvcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/sangtran/Desktop/Project/dotnet/ComicSys/ComicSys/ComicSys/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-jkrl0aaqo9
